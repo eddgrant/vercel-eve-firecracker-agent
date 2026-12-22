@@ -38,7 +38,7 @@ services:
   # Point Eve at it with OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4318
   #   docker compose up -d jaeger
   jaeger:
-    image: jaegertracing/all-in-one:1.62.0
+    image: jaegertracing/all-in-one:1.76.0
     container_name: eve-jaeger
     environment:
       # OTLP receivers are off by default on this tag; turn them on explicitly.
