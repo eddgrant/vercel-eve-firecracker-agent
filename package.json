@@ -33,7 +33,7 @@
     "forgevm:clean": "tsx scripts/forgevm-clean.mts"
   },
   "dependencies": {
-    "@ai-sdk/openai-compatible": "3.0.0-beta.57",
+    "@ai-sdk/openai-compatible": "3.0.100",
     "@opentelemetry/api": "^1.9.1",
     "@opentelemetry/exporter-trace-otlp-http": "^0.219.0",
     "@opentelemetry/sdk-node": "^0.219.0",
