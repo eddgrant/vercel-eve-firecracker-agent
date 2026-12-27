@@ -41,7 +41,7 @@
     "ai": "7.0.0-beta.178",
     "eve": "^0.11.7",
     "forgevm": "0.1.1",
-    "zod": "4.4.3"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/node": "24.x",
